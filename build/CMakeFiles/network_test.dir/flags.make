@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -isystem /home/pastor/Public/code/cppserv/build/_deps/googletest-src/googletest/include -isystem /home/pastor/Public/code/cppserv/build/_deps/googletest-src/googletest
+CXX_INCLUDES = -I/home/pastor/Public/code/cppserv/include -isystem /home/pastor/Public/code/cppserv/build/_deps/googletest-src/googletest/include -isystem /home/pastor/Public/code/cppserv/build/_deps/googletest-src/googletest
 
-CXX_FLAGS = -std=c++17
+CXX_FLAGS = -std=c++17 -Wall -Wextra -g
 

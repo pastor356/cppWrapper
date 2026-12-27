@@ -49,9 +49,12 @@ list(TRANSFORM TESTFILES PREPEND ${TESTDIR})
 
 add_library(network OBJECT ${SRCFILES})
 target_include_directories(network PRIVATE ${HEADERDIR})
+target_compile_options(network PRIVATE -Wall -Wextra -g)
 
 
 add_executable(network_test ${TESTDIR}main_test.cpp ${TESTFILES})
+target_compile_options(network_test PRIVATE -Wall -Wextra -g)
+target_include_directories(network_test PRIVATE ${HEADERDIR})
 target_link_libraries(network_test network gtest gtest_main)
 
 

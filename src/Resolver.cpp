@@ -1,7 +1,7 @@
 #include "Resolver.hpp"
 
 
-Resolver::resolve(std::string const& hostname, 
+addrInfo Resolver::resolve(std::string const& hostname, 
 		std::string const& service, SocketParams const& params) const {
 
 	struct addrinfo *res, hints;
@@ -22,10 +22,13 @@ Resolver::resolve(std::string const& hostname,
 	if((err = getaddrinfo(hostname.c_str(), 
 					service.c_str(), &hints, &res)) != 0) {
 		logError << std::string{"getaddrinfo() failed: "} + gai_strerror(err);
-		return(nullptr);
+		return(addrInfo(nullptr, addrinfoDeleter));
 	}
 
 	return(addrInfo(res, addrinfoDeleter));
 }
 
 
+void addrinfoDeleter(struct addrinfo* ai) {
+	if(ai) ::freeaddrinfo(ai);
+}

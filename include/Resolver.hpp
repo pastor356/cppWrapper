@@ -6,10 +6,11 @@
 #include <memory>
 #include <string> 
 #include <cstring>
+#include "ConsoleLogger.hpp"
 
-using addrInfo = std::unique_ptr<struct addrinfo, void(struct addrinfo*)>;
+using addrInfo = std::unique_ptr<struct addrinfo, void(*)(struct addrinfo*)>;
 
-constexpr void addrinfoDeleter(struct addrinfo*);
+void addrinfoDeleter(struct addrinfo* ai);
 
 enum class SockRole {
 	SOCK_SERV,

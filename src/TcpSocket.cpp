@@ -155,7 +155,14 @@ std::unique_ptr<IConnection> TcpSocket::connect(addrInfo const& resolvedAddress)
 		
 	} while((iter = iter->ai_next) != NULL);
 
-	return(std::make_unique<TcpCallee>(this->sockFd, iter->ai_addr));
+	if(iter == NULL) {
+		logError << std::string{"connect() failed: "} + strerror(errno);
+		struct sockaddr_storage failed;
+		return(std::make_unique<TcpCallee>(-1, failed));
+	}
+
+	return(std::make_unique<TcpCallee>(this->sockFd, 
+				*(reinterpret_cast<struct sockaddr_storage*>(iter->ai_addr))));
 }
 
 
