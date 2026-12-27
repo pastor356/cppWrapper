@@ -28,6 +28,8 @@ set(HEADERFILES
 	TcpCaller.hpp
 	TcpConnection.hpp
 	TcpSocket.hpp
+	Packet.hpp
+	TimerQueue.hpp
 )
 
 set(SRCFILES
@@ -37,10 +39,18 @@ set(SRCFILES
 	TcpConnection.cpp
 	TcpSocket.cpp
 	Resolver.cpp
+	TimerQueue.cpp
 )
 
 set(TESTFILES
+	QosMockTest.cpp
 	network_test.cpp
+)
+
+set(MOCKS
+	SocketMock.hpp
+	ConnectionMock.hpp
+	QosMock.hpp
 )
 
 list(TRANSFORM HEADERFILES PREPEND ${HEADERDIR})
@@ -53,8 +63,8 @@ target_compile_options(network PRIVATE -Wall -Wextra -g)
 
 
 add_executable(network_test ${TESTDIR}main_test.cpp ${TESTFILES})
-target_compile_options(network_test PRIVATE -Wall -Wextra -g)
-target_include_directories(network_test PRIVATE ${HEADERDIR})
+target_include_directories(network_test PRIVATE ${HEADERDIR} ${TESTDIR})
+target_compile_options(network_test PRIVATE -Wall -Wextra -g -Werror)
 target_link_libraries(network_test network gtest gtest_main)
 
 

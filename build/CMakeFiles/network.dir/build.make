@@ -156,12 +156,27 @@ CMakeFiles/network.dir/src/Resolver.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/src/Resolver.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/src/Resolver.cpp -o CMakeFiles/network.dir/src/Resolver.cpp.s
 
+CMakeFiles/network.dir/src/TimerQueue.cpp.o: CMakeFiles/network.dir/flags.make
+CMakeFiles/network.dir/src/TimerQueue.cpp.o: /home/pastor/Public/code/cppserv/src/TimerQueue.cpp
+CMakeFiles/network.dir/src/TimerQueue.cpp.o: CMakeFiles/network.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/network.dir/src/TimerQueue.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/network.dir/src/TimerQueue.cpp.o -MF CMakeFiles/network.dir/src/TimerQueue.cpp.o.d -o CMakeFiles/network.dir/src/TimerQueue.cpp.o -c /home/pastor/Public/code/cppserv/src/TimerQueue.cpp
+
+CMakeFiles/network.dir/src/TimerQueue.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network.dir/src/TimerQueue.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/pastor/Public/code/cppserv/src/TimerQueue.cpp > CMakeFiles/network.dir/src/TimerQueue.cpp.i
+
+CMakeFiles/network.dir/src/TimerQueue.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/src/TimerQueue.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/src/TimerQueue.cpp -o CMakeFiles/network.dir/src/TimerQueue.cpp.s
+
 network: CMakeFiles/network.dir/src/ConsoleLogger.cpp.o
 network: CMakeFiles/network.dir/src/TcpCallee.cpp.o
 network: CMakeFiles/network.dir/src/TcpCaller.cpp.o
 network: CMakeFiles/network.dir/src/TcpConnection.cpp.o
 network: CMakeFiles/network.dir/src/TcpSocket.cpp.o
 network: CMakeFiles/network.dir/src/Resolver.cpp.o
+network: CMakeFiles/network.dir/src/TimerQueue.cpp.o
 network: CMakeFiles/network.dir/build.make
 .PHONY : network
 

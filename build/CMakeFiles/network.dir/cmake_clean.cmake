@@ -11,6 +11,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/network.dir/src/TcpConnection.cpp.o.d"
   "CMakeFiles/network.dir/src/TcpSocket.cpp.o"
   "CMakeFiles/network.dir/src/TcpSocket.cpp.o.d"
+  "CMakeFiles/network.dir/src/TimerQueue.cpp.o"
+  "CMakeFiles/network.dir/src/TimerQueue.cpp.o.d"
 )
 
 # Per-language clean rules from dependency scanning.

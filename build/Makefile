@@ -383,6 +383,54 @@ src/TcpSocket.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/TcpSocket.cpp.s
 .PHONY : src/TcpSocket.cpp.s
 
+src/TimerQueue.o: src/TimerQueue.cpp.o
+.PHONY : src/TimerQueue.o
+
+# target to build an object file
+src/TimerQueue.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/TimerQueue.cpp.o
+.PHONY : src/TimerQueue.cpp.o
+
+src/TimerQueue.i: src/TimerQueue.cpp.i
+.PHONY : src/TimerQueue.i
+
+# target to preprocess a source file
+src/TimerQueue.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/TimerQueue.cpp.i
+.PHONY : src/TimerQueue.cpp.i
+
+src/TimerQueue.s: src/TimerQueue.cpp.s
+.PHONY : src/TimerQueue.s
+
+# target to generate assembly for a file
+src/TimerQueue.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/TimerQueue.cpp.s
+.PHONY : src/TimerQueue.cpp.s
+
+test/QosMockTest.o: test/QosMockTest.cpp.o
+.PHONY : test/QosMockTest.o
+
+# target to build an object file
+test/QosMockTest.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network_test.dir/build.make CMakeFiles/network_test.dir/test/QosMockTest.cpp.o
+.PHONY : test/QosMockTest.cpp.o
+
+test/QosMockTest.i: test/QosMockTest.cpp.i
+.PHONY : test/QosMockTest.i
+
+# target to preprocess a source file
+test/QosMockTest.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network_test.dir/build.make CMakeFiles/network_test.dir/test/QosMockTest.cpp.i
+.PHONY : test/QosMockTest.cpp.i
+
+test/QosMockTest.s: test/QosMockTest.cpp.s
+.PHONY : test/QosMockTest.s
+
+# target to generate assembly for a file
+test/QosMockTest.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network_test.dir/build.make CMakeFiles/network_test.dir/test/QosMockTest.cpp.s
+.PHONY : test/QosMockTest.cpp.s
+
 test/main_test.o: test/main_test.cpp.o
 .PHONY : test/main_test.o
 
@@ -467,6 +515,12 @@ help:
 	@echo "... src/TcpSocket.o"
 	@echo "... src/TcpSocket.i"
 	@echo "... src/TcpSocket.s"
+	@echo "... src/TimerQueue.o"
+	@echo "... src/TimerQueue.i"
+	@echo "... src/TimerQueue.s"
+	@echo "... test/QosMockTest.o"
+	@echo "... test/QosMockTest.i"
+	@echo "... test/QosMockTest.s"
 	@echo "... test/main_test.o"
 	@echo "... test/main_test.i"
 	@echo "... test/main_test.s"

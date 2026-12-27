@@ -86,10 +86,24 @@ CMakeFiles/network_test.dir/test/main_test.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network_test.dir/test/main_test.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/test/main_test.cpp -o CMakeFiles/network_test.dir/test/main_test.cpp.s
 
+CMakeFiles/network_test.dir/test/QosMockTest.cpp.o: CMakeFiles/network_test.dir/flags.make
+CMakeFiles/network_test.dir/test/QosMockTest.cpp.o: /home/pastor/Public/code/cppserv/test/QosMockTest.cpp
+CMakeFiles/network_test.dir/test/QosMockTest.cpp.o: CMakeFiles/network_test.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/network_test.dir/test/QosMockTest.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/network_test.dir/test/QosMockTest.cpp.o -MF CMakeFiles/network_test.dir/test/QosMockTest.cpp.o.d -o CMakeFiles/network_test.dir/test/QosMockTest.cpp.o -c /home/pastor/Public/code/cppserv/test/QosMockTest.cpp
+
+CMakeFiles/network_test.dir/test/QosMockTest.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network_test.dir/test/QosMockTest.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/pastor/Public/code/cppserv/test/QosMockTest.cpp > CMakeFiles/network_test.dir/test/QosMockTest.cpp.i
+
+CMakeFiles/network_test.dir/test/QosMockTest.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network_test.dir/test/QosMockTest.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/test/QosMockTest.cpp -o CMakeFiles/network_test.dir/test/QosMockTest.cpp.s
+
 CMakeFiles/network_test.dir/test/network_test.cpp.o: CMakeFiles/network_test.dir/flags.make
 CMakeFiles/network_test.dir/test/network_test.cpp.o: /home/pastor/Public/code/cppserv/test/network_test.cpp
 CMakeFiles/network_test.dir/test/network_test.cpp.o: CMakeFiles/network_test.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/network_test.dir/test/network_test.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/network_test.dir/test/network_test.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/network_test.dir/test/network_test.cpp.o -MF CMakeFiles/network_test.dir/test/network_test.cpp.o.d -o CMakeFiles/network_test.dir/test/network_test.cpp.o -c /home/pastor/Public/code/cppserv/test/network_test.cpp
 
 CMakeFiles/network_test.dir/test/network_test.cpp.i: cmake_force
@@ -103,6 +117,7 @@ CMakeFiles/network_test.dir/test/network_test.cpp.s: cmake_force
 # Object files for target network_test
 network_test_OBJECTS = \
 "CMakeFiles/network_test.dir/test/main_test.cpp.o" \
+"CMakeFiles/network_test.dir/test/QosMockTest.cpp.o" \
 "CMakeFiles/network_test.dir/test/network_test.cpp.o"
 
 # External object files for target network_test
@@ -112,9 +127,11 @@ network_test_EXTERNAL_OBJECTS = \
 "/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TcpCaller.cpp.o" \
 "/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TcpConnection.cpp.o" \
 "/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TcpSocket.cpp.o" \
-"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/Resolver.cpp.o"
+"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/Resolver.cpp.o" \
+"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TimerQueue.cpp.o"
 
 network_test: CMakeFiles/network_test.dir/test/main_test.cpp.o
+network_test: CMakeFiles/network_test.dir/test/QosMockTest.cpp.o
 network_test: CMakeFiles/network_test.dir/test/network_test.cpp.o
 network_test: CMakeFiles/network.dir/src/ConsoleLogger.cpp.o
 network_test: CMakeFiles/network.dir/src/TcpCallee.cpp.o
@@ -122,13 +139,14 @@ network_test: CMakeFiles/network.dir/src/TcpCaller.cpp.o
 network_test: CMakeFiles/network.dir/src/TcpConnection.cpp.o
 network_test: CMakeFiles/network.dir/src/TcpSocket.cpp.o
 network_test: CMakeFiles/network.dir/src/Resolver.cpp.o
+network_test: CMakeFiles/network.dir/src/TimerQueue.cpp.o
 network_test: CMakeFiles/network_test.dir/build.make
 network_test: CMakeFiles/network_test.dir/compiler_depend.ts
 network_test: lib/libgtest.a
 network_test: lib/libgtest_main.a
 network_test: lib/libgtest.a
 network_test: CMakeFiles/network_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable network_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable network_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/network_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

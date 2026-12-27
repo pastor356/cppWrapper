@@ -14,6 +14,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/pastor/Public/code/cppserv/src/TcpCaller.cpp" "CMakeFiles/network.dir/src/TcpCaller.cpp.o" "gcc" "CMakeFiles/network.dir/src/TcpCaller.cpp.o.d"
   "/home/pastor/Public/code/cppserv/src/TcpConnection.cpp" "CMakeFiles/network.dir/src/TcpConnection.cpp.o" "gcc" "CMakeFiles/network.dir/src/TcpConnection.cpp.o.d"
   "/home/pastor/Public/code/cppserv/src/TcpSocket.cpp" "CMakeFiles/network.dir/src/TcpSocket.cpp.o" "gcc" "CMakeFiles/network.dir/src/TcpSocket.cpp.o.d"
+  "/home/pastor/Public/code/cppserv/src/TimerQueue.cpp" "CMakeFiles/network.dir/src/TimerQueue.cpp.o" "gcc" "CMakeFiles/network.dir/src/TimerQueue.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

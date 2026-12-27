@@ -1,5 +1,7 @@
 file(REMOVE_RECURSE
   "CMakeFiles/network_test.dir/link.d"
+  "CMakeFiles/network_test.dir/test/QosMockTest.cpp.o"
+  "CMakeFiles/network_test.dir/test/QosMockTest.cpp.o.d"
   "CMakeFiles/network_test.dir/test/main_test.cpp.o"
   "CMakeFiles/network_test.dir/test/main_test.cpp.o.d"
   "CMakeFiles/network_test.dir/test/network_test.cpp.o"
