@@ -128,7 +128,10 @@ network_test_EXTERNAL_OBJECTS = \
 "/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TcpConnection.cpp.o" \
 "/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TcpSocket.cpp.o" \
 "/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/Resolver.cpp.o" \
-"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TimerQueue.cpp.o"
+"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/TimerQueue.cpp.o" \
+"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o" \
+"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o" \
+"/home/pastor/Public/code/cppserv/build/CMakeFiles/network.dir/src/Qos1.cpp.o"
 
 network_test: CMakeFiles/network_test.dir/test/main_test.cpp.o
 network_test: CMakeFiles/network_test.dir/test/QosMockTest.cpp.o
@@ -140,9 +143,13 @@ network_test: CMakeFiles/network.dir/src/TcpConnection.cpp.o
 network_test: CMakeFiles/network.dir/src/TcpSocket.cpp.o
 network_test: CMakeFiles/network.dir/src/Resolver.cpp.o
 network_test: CMakeFiles/network.dir/src/TimerQueue.cpp.o
+network_test: CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o
+network_test: CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o
+network_test: CMakeFiles/network.dir/src/Qos1.cpp.o
 network_test: CMakeFiles/network_test.dir/build.make
 network_test: CMakeFiles/network_test.dir/compiler_depend.ts
 network_test: lib/libgtest.a
+network_test: lib/libgmock.a
 network_test: lib/libgtest_main.a
 network_test: lib/libgtest.a
 network_test: CMakeFiles/network_test.dir/link.txt

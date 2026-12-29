@@ -3,6 +3,7 @@ network_test: \
   /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o \
   /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o \
   CMakeFiles/network_test.dir/test/main_test.cpp.o \
+  CMakeFiles/network_test.dir/test/QosMockTest.cpp.o \
   CMakeFiles/network_test.dir/test/network_test.cpp.o \
   CMakeFiles/network.dir/src/ConsoleLogger.cpp.o \
   CMakeFiles/network.dir/src/TcpCallee.cpp.o \
@@ -10,7 +11,12 @@ network_test: \
   CMakeFiles/network.dir/src/TcpConnection.cpp.o \
   CMakeFiles/network.dir/src/TcpSocket.cpp.o \
   CMakeFiles/network.dir/src/Resolver.cpp.o \
+  CMakeFiles/network.dir/src/TimerQueue.cpp.o \
+  CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o \
+  CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o \
+  CMakeFiles/network.dir/src/Qos1.cpp.o \
   lib/libgtest.a \
+  lib/libgmock.a \
   lib/libgtest_main.a \
   lib/libgtest.a \
   /usr/lib/gcc/x86_64-redhat-linux/15/libstdc++.so \
@@ -49,6 +55,8 @@ network_test: \
 
 CMakeFiles/network_test.dir/test/main_test.cpp.o:
 
+CMakeFiles/network_test.dir/test/QosMockTest.cpp.o:
+
 CMakeFiles/network_test.dir/test/network_test.cpp.o:
 
 CMakeFiles/network.dir/src/ConsoleLogger.cpp.o:
@@ -63,7 +71,17 @@ CMakeFiles/network.dir/src/TcpSocket.cpp.o:
 
 CMakeFiles/network.dir/src/Resolver.cpp.o:
 
+CMakeFiles/network.dir/src/TimerQueue.cpp.o:
+
+CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o:
+
+CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o:
+
+CMakeFiles/network.dir/src/Qos1.cpp.o:
+
 lib/libgtest.a:
+
+lib/libgmock.a:
 
 lib/libgtest_main.a:
 

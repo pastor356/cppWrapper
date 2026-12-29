@@ -1,6 +1,12 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o"
+  "CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o.d"
+  "CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o"
+  "CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o.d"
   "CMakeFiles/network.dir/src/ConsoleLogger.cpp.o"
   "CMakeFiles/network.dir/src/ConsoleLogger.cpp.o.d"
+  "CMakeFiles/network.dir/src/Qos1.cpp.o"
+  "CMakeFiles/network.dir/src/Qos1.cpp.o.d"
   "CMakeFiles/network.dir/src/Resolver.cpp.o"
   "CMakeFiles/network.dir/src/Resolver.cpp.o.d"
   "CMakeFiles/network.dir/src/TcpCallee.cpp.o"

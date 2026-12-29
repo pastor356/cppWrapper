@@ -8,7 +8,10 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/home/pastor/Public/code/cppserv/src/BaseQualityStrategy.cpp" "CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o" "gcc" "CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o.d"
+  "/home/pastor/Public/code/cppserv/src/ConnectionDecorator.cpp" "CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o" "gcc" "CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o.d"
   "/home/pastor/Public/code/cppserv/src/ConsoleLogger.cpp" "CMakeFiles/network.dir/src/ConsoleLogger.cpp.o" "gcc" "CMakeFiles/network.dir/src/ConsoleLogger.cpp.o.d"
+  "/home/pastor/Public/code/cppserv/src/Qos1.cpp" "CMakeFiles/network.dir/src/Qos1.cpp.o" "gcc" "CMakeFiles/network.dir/src/Qos1.cpp.o.d"
   "/home/pastor/Public/code/cppserv/src/Resolver.cpp" "CMakeFiles/network.dir/src/Resolver.cpp.o" "gcc" "CMakeFiles/network.dir/src/Resolver.cpp.o.d"
   "/home/pastor/Public/code/cppserv/src/TcpCallee.cpp" "CMakeFiles/network.dir/src/TcpCallee.cpp.o" "gcc" "CMakeFiles/network.dir/src/TcpCallee.cpp.o.d"
   "/home/pastor/Public/code/cppserv/src/TcpCaller.cpp" "CMakeFiles/network.dir/src/TcpCaller.cpp.o" "gcc" "CMakeFiles/network.dir/src/TcpCaller.cpp.o.d"

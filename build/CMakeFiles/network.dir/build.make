@@ -170,6 +170,48 @@ CMakeFiles/network.dir/src/TimerQueue.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/src/TimerQueue.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/src/TimerQueue.cpp -o CMakeFiles/network.dir/src/TimerQueue.cpp.s
 
+CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o: CMakeFiles/network.dir/flags.make
+CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o: /home/pastor/Public/code/cppserv/src/BaseQualityStrategy.cpp
+CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o: CMakeFiles/network.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o -MF CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o.d -o CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o -c /home/pastor/Public/code/cppserv/src/BaseQualityStrategy.cpp
+
+CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/pastor/Public/code/cppserv/src/BaseQualityStrategy.cpp > CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.i
+
+CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/src/BaseQualityStrategy.cpp -o CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.s
+
+CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o: CMakeFiles/network.dir/flags.make
+CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o: /home/pastor/Public/code/cppserv/src/ConnectionDecorator.cpp
+CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o: CMakeFiles/network.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o -MF CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o.d -o CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o -c /home/pastor/Public/code/cppserv/src/ConnectionDecorator.cpp
+
+CMakeFiles/network.dir/src/ConnectionDecorator.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network.dir/src/ConnectionDecorator.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/pastor/Public/code/cppserv/src/ConnectionDecorator.cpp > CMakeFiles/network.dir/src/ConnectionDecorator.cpp.i
+
+CMakeFiles/network.dir/src/ConnectionDecorator.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/src/ConnectionDecorator.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/src/ConnectionDecorator.cpp -o CMakeFiles/network.dir/src/ConnectionDecorator.cpp.s
+
+CMakeFiles/network.dir/src/Qos1.cpp.o: CMakeFiles/network.dir/flags.make
+CMakeFiles/network.dir/src/Qos1.cpp.o: /home/pastor/Public/code/cppserv/src/Qos1.cpp
+CMakeFiles/network.dir/src/Qos1.cpp.o: CMakeFiles/network.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/pastor/Public/code/cppserv/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/network.dir/src/Qos1.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/network.dir/src/Qos1.cpp.o -MF CMakeFiles/network.dir/src/Qos1.cpp.o.d -o CMakeFiles/network.dir/src/Qos1.cpp.o -c /home/pastor/Public/code/cppserv/src/Qos1.cpp
+
+CMakeFiles/network.dir/src/Qos1.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network.dir/src/Qos1.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/pastor/Public/code/cppserv/src/Qos1.cpp > CMakeFiles/network.dir/src/Qos1.cpp.i
+
+CMakeFiles/network.dir/src/Qos1.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/src/Qos1.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/pastor/Public/code/cppserv/src/Qos1.cpp -o CMakeFiles/network.dir/src/Qos1.cpp.s
+
 network: CMakeFiles/network.dir/src/ConsoleLogger.cpp.o
 network: CMakeFiles/network.dir/src/TcpCallee.cpp.o
 network: CMakeFiles/network.dir/src/TcpCaller.cpp.o
@@ -177,6 +219,9 @@ network: CMakeFiles/network.dir/src/TcpConnection.cpp.o
 network: CMakeFiles/network.dir/src/TcpSocket.cpp.o
 network: CMakeFiles/network.dir/src/Resolver.cpp.o
 network: CMakeFiles/network.dir/src/TimerQueue.cpp.o
+network: CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o
+network: CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o
+network: CMakeFiles/network.dir/src/Qos1.cpp.o
 network: CMakeFiles/network.dir/build.make
 .PHONY : network
 

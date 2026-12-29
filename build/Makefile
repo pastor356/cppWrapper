@@ -239,6 +239,54 @@ gtest_main/fast:
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
 .PHONY : gtest_main/fast
 
+src/BaseQualityStrategy.o: src/BaseQualityStrategy.cpp.o
+.PHONY : src/BaseQualityStrategy.o
+
+# target to build an object file
+src/BaseQualityStrategy.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.o
+.PHONY : src/BaseQualityStrategy.cpp.o
+
+src/BaseQualityStrategy.i: src/BaseQualityStrategy.cpp.i
+.PHONY : src/BaseQualityStrategy.i
+
+# target to preprocess a source file
+src/BaseQualityStrategy.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.i
+.PHONY : src/BaseQualityStrategy.cpp.i
+
+src/BaseQualityStrategy.s: src/BaseQualityStrategy.cpp.s
+.PHONY : src/BaseQualityStrategy.s
+
+# target to generate assembly for a file
+src/BaseQualityStrategy.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/BaseQualityStrategy.cpp.s
+.PHONY : src/BaseQualityStrategy.cpp.s
+
+src/ConnectionDecorator.o: src/ConnectionDecorator.cpp.o
+.PHONY : src/ConnectionDecorator.o
+
+# target to build an object file
+src/ConnectionDecorator.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/ConnectionDecorator.cpp.o
+.PHONY : src/ConnectionDecorator.cpp.o
+
+src/ConnectionDecorator.i: src/ConnectionDecorator.cpp.i
+.PHONY : src/ConnectionDecorator.i
+
+# target to preprocess a source file
+src/ConnectionDecorator.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/ConnectionDecorator.cpp.i
+.PHONY : src/ConnectionDecorator.cpp.i
+
+src/ConnectionDecorator.s: src/ConnectionDecorator.cpp.s
+.PHONY : src/ConnectionDecorator.s
+
+# target to generate assembly for a file
+src/ConnectionDecorator.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/ConnectionDecorator.cpp.s
+.PHONY : src/ConnectionDecorator.cpp.s
+
 src/ConsoleLogger.o: src/ConsoleLogger.cpp.o
 .PHONY : src/ConsoleLogger.o
 
@@ -262,6 +310,30 @@ src/ConsoleLogger.s: src/ConsoleLogger.cpp.s
 src/ConsoleLogger.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/ConsoleLogger.cpp.s
 .PHONY : src/ConsoleLogger.cpp.s
+
+src/Qos1.o: src/Qos1.cpp.o
+.PHONY : src/Qos1.o
+
+# target to build an object file
+src/Qos1.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/Qos1.cpp.o
+.PHONY : src/Qos1.cpp.o
+
+src/Qos1.i: src/Qos1.cpp.i
+.PHONY : src/Qos1.i
+
+# target to preprocess a source file
+src/Qos1.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/Qos1.cpp.i
+.PHONY : src/Qos1.cpp.i
+
+src/Qos1.s: src/Qos1.cpp.s
+.PHONY : src/Qos1.s
+
+# target to generate assembly for a file
+src/Qos1.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/network.dir/build.make CMakeFiles/network.dir/src/Qos1.cpp.s
+.PHONY : src/Qos1.cpp.s
 
 src/Resolver.o: src/Resolver.cpp.o
 .PHONY : src/Resolver.o
@@ -497,9 +569,18 @@ help:
 	@echo "... gtest_main"
 	@echo "... network"
 	@echo "... network_test"
+	@echo "... src/BaseQualityStrategy.o"
+	@echo "... src/BaseQualityStrategy.i"
+	@echo "... src/BaseQualityStrategy.s"
+	@echo "... src/ConnectionDecorator.o"
+	@echo "... src/ConnectionDecorator.i"
+	@echo "... src/ConnectionDecorator.s"
 	@echo "... src/ConsoleLogger.o"
 	@echo "... src/ConsoleLogger.i"
 	@echo "... src/ConsoleLogger.s"
+	@echo "... src/Qos1.o"
+	@echo "... src/Qos1.i"
+	@echo "... src/Qos1.s"
 	@echo "... src/Resolver.o"
 	@echo "... src/Resolver.i"
 	@echo "... src/Resolver.s"
